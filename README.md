@@ -19,9 +19,17 @@ You will deliver a focused, reproducible prototype or analysis, not a production
 2. **[ONS LAD boundaries](https://www.data.gov.uk/dataset/e2f256dc-9313-487b-8190-46b0da8c2798/local-authority-districts-december-2025-boundaries-uk-bgc)** — Download vector boundary; select region by code/official lookup, check CRS. Use England-only analysis.
    - Rights: ONS OGL with OS attribution; https://www.ons.gov.uk/methodology/geography/licences
 
+### Direct access and exact file selection
+
+- **[October 2026 REPD CSV](https://assets.publishing.service.gov.uk/media/6af42ff0a4004bdbe54e54a5/REPD_Publication_Q3_2026.csv)** — Download 4.98 MB publisher-listed file; retain original.
+- **[ONS LAD GeoPackage](https://open-geography-portalx-ons.hub.arcgis.com/api/download/v1/items/54b2a8f849f743aea669488cab415c8f/geoPackage?layers=0)** — Use boundary layer, verify code matching.
+- **[ONS LAD-to-region lookup](https://www.data.gov.uk/dataset/0d3aa3a1-1bed-4202-b786-759e806a024c/local-authority-district-to-region-april-2025-lookup-in-en-v2)** — Download CSV from catalogue; official LAD region membership.
+
+The direct file URLs above are publisher-listed links; some binary endpoints cannot be opened by the review crawler. If a link changes or a download fails, use the original publisher landing page and the indicated release/file name (do not silently substitute a different vintage). Record actual download, hash and licence. For interactive geographic downloads use the named catalogue or exact title; no raw data is bundled.
+
 **What to look for:** Project/reference ID, technology, development status, installed capacity (MW), coordinate fields (verify CRS from provider notes), LAD geometry/code; flag unknown capacity or location.
 
-**Scope:** October 2026 REPD snapshot, solar photovoltaic projects in one English region, unique project records, one point-in-polygon join to comparable LADs.
+**Scope:** October 2026 REPD snapshot, solar photovoltaic projects in one English region, unique current project records (exclude superseded/revised planning applications), one point-in-polygon join to comparable LADs.
 
 **First checkpoint:** Open the CSV, find a real solar record and verify the coordinate definition and capacity unit before plotting.
 
@@ -40,6 +48,10 @@ Keep original files locally, document exact acquisition details and confirm righ
 3. **Build and analyse:** Spatially join points to LADs; handle boundary ambiguity without double counting. Aggregate unique projects and known MW by mapped status; keep missing MW separate.
 4. **Evaluate and validate:** Map project locations and LAD totals. Independently reconcile five site records, all mapped counts and MW sums; rank top three by known consented non-operational MW.
 5. **Recommend and hand over:** Recommend further review, noting planning data threshold and snapshot limitations; no assumptions about delivery or economic viability.
+
+**Recommended path:** Default: Yorkshire and The Humber; October 2026 snapshot; solar photovoltaic projects only.
+
+For exact software actions and first working example, follow the [Practical implementation walkthrough](project/PRACTICAL_WALKTHROUGH.md). **First successful checkpoint:** A solar project with confirmed source coordinates plots in a plausible location; status and capacity units are mapped and the site ID is retained.
 
 **Tools:** QGIS or Python/GeoPandas, pandas; no paid geocoding.
 

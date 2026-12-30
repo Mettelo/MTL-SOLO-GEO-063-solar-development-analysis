@@ -8,7 +8,7 @@ A regional officer needs to identify where large solar developments are concentr
 Stakeholder: Regional renewable energy planning officer. Decision: Which three administrative areas should be reviewed for consented non-operational solar capacity?
 
 ## Scope
-October 2026 REPD snapshot, solar photovoltaic projects in one English region, unique project records, one point-in-polygon join to comparable LADs.
+October 2026 REPD snapshot, solar photovoltaic projects in one English region, unique current project records (exclude superseded/revised planning applications), one point-in-polygon join to comparable LADs.
 
 ## Required questions
 1. Where are mapped solar projects concentrated?

@@ -7,7 +7,7 @@ Regional renewable energy planning officer is the simulated commissioner, not a 
 Which three administrative areas should be reviewed for consented non-operational solar capacity?
 
 ## Scope and assumptions
-October 2026 REPD snapshot, solar photovoltaic projects in one English region, unique project records, one point-in-polygon join to comparable LADs. Data represent their documented release and coverage; verify actual schema and values. Timebox 10–14 days, one participant, no paid service.
+October 2026 REPD snapshot, solar photovoltaic projects in one English region, unique current project records (exclude superseded/revised planning applications), one point-in-polygon join to comparable LADs. Data represent their documented release and coverage; verify actual schema and values. Timebox 10–14 days, one participant, no paid service.
 
 ## Questions
 1. Where are mapped solar projects concentrated?
