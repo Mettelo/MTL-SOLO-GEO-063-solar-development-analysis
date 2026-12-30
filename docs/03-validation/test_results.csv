@@ -1,0 +1,6 @@
+test_id,test_name,procedure,expected,actual,status,evidence_path,remediation_retest
+"T1","Project/status integrity","Audit IDs, status mapping and technology filter.","No duplicate counted project; unknowns visible.","","NOT RUN","",""
+"T2","CRS and bounds","Check declared source CRS, coordinates and five plotted points.","Correct geography or explicit rejection.","","NOT RUN","",""
+"T3","Spatial assignment","Audit boundary intersection/ambiguous IDs.","Each mapped site assigned once or isolated.","","NOT RUN","",""
+"T4","Capacity reconciliation","Independently sum five records and region totals.","Exact to source precision, no zero-filling.","","NOT RUN","",""
+"T5","Clean rerun","Re-run from source freeze.","Same counts, MW and rankings.","","NOT RUN","",""
